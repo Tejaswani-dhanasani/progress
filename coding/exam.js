@@ -139,7 +139,6 @@ for (const fruit of fruits) {
     console.log(fruit);
 }  
 
-
 const human = {
     name : "Hima",
     years  : 24,
@@ -151,3 +150,43 @@ for (const key in human){
 for (const value in human){
     console.log(value);
 }
+
+//functions: Reusability of block of a code designed to perform particular task
+//syntax:-    function functionname(){
+                                  //function body 
+//                                           }
+//            functionname();
+function click(){
+    console.log("my message");
+}
+click();
+
+//function declaration
+function vasu(){
+    let srinu = "seedari";
+    console.log(srinu);
+}
+vasu();
+
+//function with parameters
+function chinnu(name){
+    console.log(name);
+}
+chinnu("chinnari");
+
+function add(n,m){
+    console.log(n+m);
+}
+add(20,30);
+
+function product(l,k){
+      console.log(l*k);
+}
+product(20,50);
+
+//nameless function :- a function without function name; also called as anonymous function
+//basic syntax:- function(){statement}
+let strength = function(){
+    console.log("love");
+}
+strength();
